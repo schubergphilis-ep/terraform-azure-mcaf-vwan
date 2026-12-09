@@ -195,6 +195,9 @@ resource "azurerm_firewall_policy" "this" {
   }
 
   tags = merge(var.tags, { "Resource Type" = "Firewall Policy" })
+
+  # A policy update pushes to its firewalls; while the hub is updating that push faults the firewall.
+  depends_on = [azurerm_virtual_hub.this]
 }
 
 resource "azurerm_virtual_hub_routing_intent" "this" {
