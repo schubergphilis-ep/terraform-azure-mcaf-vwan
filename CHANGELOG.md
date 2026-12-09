@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.1.1](https://github.com/schubergphilis-ep/terraform-azure-mcaf-vwan/compare/v2.1.0...v2.1.1) (2026-12-09)
+
+
+### 🐛 Fixes
+
+* make the firewall policy wait for the virtual hub ([#8](https://github.com/schubergphilis-ep/terraform-azure-mcaf-vwan/issues/8)) ([7d1180d](https://github.com/schubergphilis-ep/terraform-azure-mcaf-vwan/commit/7d1180d9b6d1dfebb649a04237fef483b7ebba53))
+
 ## [2.1.0](https://github.com/schubergphilis-ep/terraform-azure-mcaf-vwan/compare/v2.0.1...v2.1.0) (2026-09-21)
 
 
